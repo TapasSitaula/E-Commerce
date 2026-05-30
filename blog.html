@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChronoCove</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Lexend+Exa&display=swap");
+
+      @import url("https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap");
+
+      @import url("https://fonts.googleapis.com/css2?family=Allison&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Lexend Exa", serif;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      :root {
+        --Text: #1a1a40;
+        --Primary: #0b3d91;
+        --Secondary: #f9f6f1;
+        --Accent: #b76e79;
+        --grey: #3e3f43;
+        --light-black: #1d1d1d;
+        --light-grey: #d3d3d3;
+      }
+
+      /* Header */
+      nav {
+        width: 100%;
+        height: 15vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+        background-color: var(--Text);
+      }
+      nav div {
+        font-size: 5rem;
+        color: var(--Secondary);
+        font-family: "Lavishly Yours", serif;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+      }
+      nav ul a {
+        text-decoration: none;
+        margin: 1.5rem;
+        color: var(--Secondary);
+        font-size: 1.2rem;
+        position: relative;
+      }
+      nav li a::after {
+        content: "";
+        background: var(--Accent);
+        position: absolute;
+        height: 0.2rem;
+        width: 100%;
+        left: 0;
+        bottom: -4px;
+        transform: scaleX(0);
+        transition: transform 0.2s ease;
+      }
+      nav li a:hover::after {
+        transform: scaleX(1);
+      }
+
+      /* Container */
+      .container {
+        width: 90%;
+        max-width: 900px;
+        margin: 70px auto;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        overflow: hidden;
+      }
+
+      /* Sections */
+      section {
+        padding: 20px 25px;
+        border-bottom: 1px solid #ddd;
+        transition: transform 0.3s, background-color 0.3s;
+        display: flex;
+        flex-direction: column;
+        justify-content: left;
+      }
+
+      section:last-of-type {
+        border-bottom: none;
+      }
+
+      section:hover {
+        transform: translateY(-5px);
+      }
+
+      section h2 {
+        font-size: 1.8rem;
+        margin-bottom: 10px;
+        color: #2a5298;
+      }
+
+      section p {
+        font-size: 1rem;
+        color: #555;
+        line-height: 1.6;
+      }
+      section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      section img {
+        width: 75vw;
+      }
+
+      /* Articles Section */
+      .articles {
+        padding: 20px 25px;
+        background: #eef5fa;
+      }
+
+      .articles h3 {
+        font-size: 1.6rem;
+        margin-bottom: 15px;
+        color: #1e3c72;
+      }
+
+      .articles ul {
+        list-style: none;
+        padding: 0;
+        text-align: center;
+      }
+
+      .articles ul li {
+        margin: 10px 0;
+      }
+
+      .articles ul li a {
+        text-decoration: none;
+        color: var(--Primary);
+        font-weight: bold;
+        transition: color 0.3s, text-shadow 0.3s;
+      }
+
+      .articles ul li a:hover {
+        color: var(--Primary);
+        text-shadow: 0 0 5px #007acc;
+      }
+
+      footer {
+        background: var(--Text);
+        padding-top: 50px;
+      }
+      .footer-container {
+        width: 85vw;
+        margin: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        justify-content: space-evenly;
+      }
+      .footer-container ul {
+        list-style: none;
+      }
+      .footer-content h2 {
+        color: var(--Secondary);
+        font-size: 4rem;
+        font-family: "Allison", serif;
+        margin-bottom: 30px;
+      }
+      .ql-list a,
+      li {
+        text-decoration: none;
+        color: var(--Secondary);
+        font-size: 1rem;
+        margin-bottom: 15px;
+        position: relative;
+      }
+      .ql-list li a::after {
+        content: "";
+        background: var(--Accent);
+        position: absolute;
+        height: 0.2rem;
+        width: 100%;
+        left: 0;
+        bottom: -4px;
+        transform: scaleX(0);
+        transition: transform 0.2s ease;
+      }
+      .ql-list li a:hover::after {
+        transform: scaleX(1);
+      }
+
+      .footer-content p {
+        color: var(--Secondary);
+        font-size: 1;
+        margin-bottom: 15px;
+      }
+      .footer-content {
+        text-align: center;
+      }
+      .footer-content i {
+        font-size: 2.5rem;
+        color: var(--Secondary);
+      }
+      .Copy-right {
+        color: var(--Secondary);
+        text-align: center;
+        font-size: 1.1rem;
+        margin-top: 40px;
+      }
+      i {
+        margin-left: 10px;
+      }
+      i:hover {
+        color: var(--Accent);
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <div>ChronoCove</div>
+        <ul>
+          <li><a href="/Home.html">HOME</a></li>
+          <li><a href="/product.html">PRODUCT</a></li>
+          <li><a href="/blog.html">BLOG</a></li>
+          <li><a href="/research.html">RESEARCH</a></li>
+          <li><a href="/AboutUs.html">ABOUT US</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="image">
+      <section>
+        <img src="/assets/omega-main-banner.jpg" alt="Watch Image" />
+      </section>
+    </div>
+    <div class="container">
+      <section>
+        <h2>Ancient Timekeeping: Laying the Foundations</h2>
+        <p>
+          Long before watches existed, ancient civilizations relied on creative
+          methods to track time. The Egyptians used sundials, which relied on
+          the sun's shadow, while others developed water clocks and hourglasses.
+          These devices, although clever, were stationary and often inaccurate,
+          prompting the need for more portable and precise solutions.
+        </p>
+      </section>
+
+      <section>
+        <h2>The Birth of Mechanical Clocks</h2>
+        <p>
+          The 14th century saw the invention of mechanical clocks in Europe.
+          These clocks used gears and weights to keep time more reliably than
+          earlier methods. By the 15th century, craftsmen like Peter Henlein in
+          Germany created small, portable clocks known as "Nuremberg eggs".
+          Though they were rudimentary compared to modern standards, they paved
+          the way for wearable timepieces.
+        </p>
+      </section>
+
+      <section>
+        <h2>The Age of Pocket Watches</h2>
+        <p>
+          In the 16th century, pocket watches became the must-have accessory for
+          Europe's elite. These compact clocks, powered by mainsprings, combined
+          functionality with elegance. By the 17th century, advancements such as
+          the balance spring greatly improved their accuracy, turning pocket
+          watches into practical and stylish tools.
+        </p>
+      </section>
+
+      <section>
+        <h2>The Rise of Wristwatches</h2>
+        <p>
+          Although wristwatches were initially seen as jewelry for women, they
+          gained widespread use during World War I, when soldiers found them
+          more practical than pocket watches. By the 20th century, wristwatches
+          had become everyday essentials for both men and women. Innovations
+          like waterproofing and self-winding mechanisms made them more reliable
+          and convenient than ever before.
+        </p>
+      </section>
+
+      <section>
+        <h2>The Quartz Revolution: Affordable Precision</h2>
+        <p>
+          The 1970s brought about a revolution in timekeeping with the advent of
+          quartz technology. Watches powered by batteries and quartz crystals
+          were more affordable and precise than mechanical ones. This era, often
+          called the "Quartz Revolution," made accurate timekeeping accessible
+          to millions, reshaping the global watch market.
+        </p>
+      </section>
+
+      <section>
+        <h2>The Smartwatch Era: Timekeeping Meets Technology</h2>
+        <p>
+          In the 21st century, smartwatches have transformed what we expect from
+          a watch. Devices like the Apple Watch and Fitbit go beyond telling
+          time—they track fitness, monitor health, and sync with smartphones.
+          These multifunctional devices highlight how watches have adapted to
+          modern lifestyles while maintaining their essential role in our daily
+          lives.
+        </p>
+      </section>
+
+      <section>
+        <h2>Conclusion</h2>
+        <p>
+          The history of watches reflects humanity’s drive for innovation and
+          precision. From the sundials of ancient Egypt to today’s
+          feature-packed smartwatches, each evolution tells a story of
+          creativity and progress. Whether you prefer a timeless mechanical
+          watch or the latest smartwatch, your choice connects you to a rich
+          legacy of craftsmanship and ingenuity. As technology continues to
+          evolve, the journey of the watch is far from over.
+        </p>
+      </section>
+
+      <section class="articles">
+        <h3>Articles</h3>
+        <ul>
+          <li>
+            <a href="/Blog & Research/about.html"
+              >About Technology in Watchmaking</a
+            >
+          </li>
+          <li>
+            <a href="/Blog & Research/positive.html"
+              >Positive Impact of Technology in the Watch Industry</a
+            >
+          </li>
+          <li>
+            <a href="/Blog & Research/negative.html"
+              >Negative Impact of Technology in the Watch Industry</a
+            >
+          </li>
+          <li>
+            <a href="/Blog & Research/sells.html"
+              >How Technology Can Boost Watch Sales</a
+            >
+          </li>
+          <li>
+            <a href="/Blog & Research/conclusion.html"
+              >Overall Conclusion on Technology in the Watch Industry</a
+            >
+          </li>
+        </ul>
+      </section>
+    </div>
+    <footer>
+      <div class="footer-container">
+        <div class="footer-content">
+          <h2>Quick links</h2>
+          <ul class="ql-list">
+            <li><a href="/Home.html">HOME</a></li>
+            <li><a href="/product.html">PRODUCT</a></li>
+            <li><a href="/blog.html">BLOG</a></li>
+            <li><a href="/research.html">RESEARCH</a></li>
+            <li><a href="/AboutUs.html">ABOUT US</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-content">
+          <h2>Contact Us</h2>
+          <p>Email: Chronocove@gmail.com</p>
+          <p>Phone: +977 9734545655</p>
+          <p>Location: NewRoad, Kathmandu</p>
+        </div>
+
+        <div class="footer-content">
+          <h2>Follow us</h2>
+          <div class="social-icons">
+            <a
+              href="https://www.facebook.com/login.php"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://www.youtube.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a
+              href="https://www.instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a
+              href="https://x.com/?logout=1738420381454&mx=2"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i class="fab fa-twitter"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="Copy-right">
+        <p>&copy 2025 ChronoCove . All rights reserved</p>
+      </div>
+    </footer>
+  </body>
+</html>

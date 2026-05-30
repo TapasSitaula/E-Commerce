@@ -1,0 +1,66 @@
+
+.interior-product{
+    width:100%;
+
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.imageOne{
+    width: 32rem;
+}
+.heading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:  #1A1A40;
+    color:  #F9F6F1;
+}
+.details{
+    margin-right: 600px;
+    height: 70vh;
+    width: 50rem;
+
+}
+.checked{
+    color: orange;
+}
+.letter{
+    width:50rem
+}
+.details h4{
+    color:limegreen
+}
+
+.buy{
+  
+    font-size: 1.1rem;
+    border:none;
+    padding: 1rem 1.7rem;
+    background-color: black;
+    color: white;
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: transform .5s;
+}
+
+.buy:hover{
+    transform: scale(1);
+}
+
+.description{
+    margin-top: 50px;
+}
+.line{
+    width:100%;
+    height:5px;
+    background-color: black;
+    display:inline-block
+}
+
+/*Specs and Reviews*/
+.specs{
+    display:flex;
+    align-items: center;
+    justify-content: center
+}

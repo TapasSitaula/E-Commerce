@@ -1,0 +1,577 @@
+/* Importing font used for whole page */
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Exa&display=swap");
+/*  Importing font for logo */
+@import url("https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Allison&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lexend Exa", serif;
+}
+:root {
+  --Text: #1a1a40;
+  --Primary: #0b3d91;
+  --Secondary: #f9f6f1;
+  --Accent: #b76e79;
+  --grey: #3e3f43;
+  --light-black: #1d1d1d;
+  --light-grey: #d3d3d3;
+}
+
+/* FOR NAVIGATION */
+
+nav {
+  width: 100%;
+  height: 15vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+nav div {
+  font-size: 5rem;
+  color: var(--Secondary);
+  font-family: "Lavishly Yours", serif;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+nav ul a {
+  text-decoration: none;
+  margin: 1.5rem;
+  color: var(--Secondary);
+  font-size: 1.2rem;
+  position: relative;
+  font-family: "Lexend Exa", serif;
+}
+nav li a::after {
+  content: "";
+  background: var(--Accent);
+  position: absolute;
+  height: 0.2rem;
+  width: 100%;
+  left: 0;
+  bottom: -4px;
+  transform: scaleX(0);
+  transition: transform 0.2s ease;
+}
+nav li a:hover::after {
+  transform: scaleX(1);
+}
+
+.section {
+  min-height: 100vh;
+  width: 100%;
+  background: var(--Text);
+}
+
+/*-- Section One --*/
+.section-one {
+  height: 85vh;
+}
+.section-heading {
+  font-size: 4rem;
+  text-align: center;
+  font-family: "Allison", serif;
+  color: var(--Text);
+  background-color: var(--Secondary);
+  margin-top: 5rem;
+  height: 13vh;
+  font-weight: bolder;
+}
+/* Section images */
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 4rem;
+  margin-top: 5rem;
+}
+
+/* For images */
+.card-image0 {
+  width: 21rem;
+  transition: transform 0.5s;
+  padding-bottom: 1rem;
+}
+.card-image0:hover {
+  transform: scale(1.3);
+}
+
+.card-image01 {
+  width: 20rem;
+  transition: transform 0.5s;
+  margin-top: 2rem;
+}
+.card-image01:hover {
+  transform: scale(1.1);
+}
+
+.card-image02 {
+  width: 14.2rem;
+  transition: transform 0.5s;
+  padding-bottom: 1rem;
+}
+.card-image02:hover {
+  transform: scale(1.3);
+}
+
+.card-image03 {
+  width: 15rem;
+  transition: transform 0.5s;
+  padding-bottom: 1rem;
+}
+.card-image03:hover {
+  transform: scale(1.2);
+}
+
+/* card-name */
+.card h3 {
+  margin-top: 2rem;
+  font-family: "Lexend Exa", serif;
+}
+
+.card {
+  background-color: var(--Secondary);
+  width: 50rem;
+  height: 65vh;
+}
+/* price */
+.card p {
+  font-family: "Lexend Exa", serif;
+  margin-top: 0.6rem;
+  font-size: 1.3rem;
+}
+.card-button {
+  font-size: 1.1rem;
+  border: none;
+  padding: 0.4rem 1rem;
+  background-color: black;
+  color: white;
+  transform: scale(1.1);
+  cursor: pointer;
+  transition: transform 0.5s;
+  margin-top: 1rem;
+}
+.card-button:hover {
+  transform: scale(1);
+}
+
+.letter-color {
+  color: white;
+  text-decoration: none;
+}
+
+.letter-color:hover {
+  color: white;
+}
+
+/* --Section Two-- */
+.section-two {
+  display: flex;
+  align-items: center;
+}
+.section-two-container {
+  background: var(--Secondary);
+  width: 100%;
+  height: 50vh;
+  transform: skewY(-5deg);
+  display: flex;
+  justify-content: space-evenly;
+}
+.Heading {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  transform: skewY(4deg);
+  font-size: 5rem;
+  color: var(--Text);
+  margin-top: 40px;
+  font-family: "Allison", serif;
+}
+.content h2 {
+  transform: skewY(4deg);
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+.Astronomia-button {
+  font-size: 1.3rem;
+  font-weight: bolder;
+  padding: 15px;
+  border: none;
+  display: flex;
+  background-color: lightgray;
+  color: rgb(8, 8, 8);
+  margin-left: 6rem;
+  margin-top: 40px;
+  transform: skewY(4deg);
+  transition: transform 0.5s;
+}
+.Astronomia-button:hover {
+  transform: scale(1.1);
+}
+
+.Astronomia-button:active {
+  transform: scale(0.9);
+}
+
+/* Section Three */
+
+.sectionThree-heading {
+  font-size: 4rem;
+  text-align: center;
+  font-family: "Lexend Exa", serif;
+  color: var(--Text);
+  background-color: var(--Secondary);
+  margin-top: 2rem;
+  height: 13vh;
+  font-weight: bolder;
+}
+/* Section Three images */
+
+.card-container1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 4rem;
+}
+
+.card-image1 {
+  width: 21rem;
+  padding-bottom: 3rem;
+  margin-top: 2rem;
+  transition: transform 0.5s;
+}
+.card-image1:hover {
+  transform: scale(1.2);
+}
+
+.card-image2 {
+  width: 21rem;
+  height: 48vh;
+  transition: transform 0.5s;
+}
+.card-image2:hover {
+  transform: scale(1.2);
+}
+
+.card1 h2 {
+  font-family: "Lexend Exa", serif;
+}
+
+.nomos-name {
+  margin-top: 1rem;
+  padding-bottom: 0.6rem;
+}
+
+.card1 p {
+  font-family: "Lexend Exa", serif;
+  margin-top: 1rem;
+  font-size: 1.3rem;
+}
+
+.card1-button {
+  font-size: 1.1rem;
+  border: none;
+  padding: 0.4rem 1rem;
+  background-color: black;
+  color: white;
+  transform: scale(1.1);
+  cursor: pointer;
+  transition: transform 0.5s;
+  margin-top: 1rem;
+}
+
+.card1-button:hover {
+  transform: scale(1);
+}
+
+/* button for nomos */
+
+.card1-button1 {
+  font-size: 1.1rem;
+  border: none;
+  padding: 0.4rem 1rem;
+  background-color: black;
+  color: white;
+  transform: scale(1.1);
+  cursor: pointer;
+  transition: transform 0.5s;
+  margin-top: 0.7rem;
+}
+
+.card1-button1:hover {
+  transform: scale(1);
+}
+
+/* Card background */
+.card1 {
+  background-color: var(--Secondary);
+  width: 50rem;
+  height: 68vh;
+}
+
+/* Section Four */
+
+.section-Four {
+  display: flex;
+  align-items: center;
+}
+.sectionFour-container {
+  width: 100%;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  background-image: url(/assets/night\ banner4.webp);
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+.section-Four-Offer {
+  font-size: 4rem;
+  color: cornsilk;
+  margin-top: 7rem;
+  font-family: "Lexend Exa", serif;
+}
+.section-Four-Time {
+  font-size: 2rem;
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+  color: cornsilk;
+  font-family: "Lexend Exa", serif;
+}
+.sectionFour-button {
+  font-size: 1.3rem;
+  font-weight: bolder;
+  padding: 20px;
+  border: none;
+  display: flex;
+  background-color: lightgray;
+  color: rgb(8, 8, 8);
+  margin-left: 190px;
+  margin-top: 30px;
+  transition: transform 0.5s;
+}
+.sectionFour-button:hover {
+  transform: scale(1.1);
+}
+.sectionFour-button:active {
+  transform: scale(0.9);
+}
+.button-letter {
+  text-decoration: none;
+  font-weight: bold;
+  color: black;
+}
+
+/* Section Five*/
+
+.card-container2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 73vh;
+  gap: 4rem;
+}
+
+.card2 {
+  background-color: var(--Secondary);
+  width: 52rem;
+  height: 71vh;
+}
+
+.card2-Image {
+  width: 19rem;
+  transition: transform 0.5s;
+}
+.card2-Image:hover {
+  transform: scale(1.1);
+}
+.card2-Image1 {
+  width: 23rem;
+  margin-top: 2rem;
+  transition: transform 0.5s;
+}
+.card2-Image1:hover {
+  transform: scale(1.2);
+}
+.day-name {
+  margin-top: 2rem;
+}
+.moon-name {
+  margin-top: 3rem;
+}
+.gmt-name {
+  margin-top: 2rem;
+}
+.card2 p {
+  font-family: "Lexend Exa", serif;
+  margin-top: 1rem;
+  font-size: 1.3rem;
+}
+.card2-button {
+  font-size: 1.1rem;
+  border: none;
+  padding: 0.4rem 1rem;
+  background-color: black;
+  color: white;
+  transform: scale(1.1);
+  cursor: pointer;
+  transition: transform 0.5s;
+  margin-top: 1rem;
+}
+
+.card2-button:hover {
+  transform: scale(1.2);
+}
+.card2-button:active {
+  transform: scale(0.9);
+}
+
+/* Section Six */
+
+.section-six {
+  display: flex;
+  align-items: center;
+}
+.section-six-container {
+  background-color: rgb(114, 187, 216);
+  width: 100%;
+  height: 40vh;
+  transform: skewY(-6deg);
+  display: flex;
+  justify-content: space-evenly;
+}
+.section-six-image {
+  transform: skewY(6deg);
+}
+
+.Bugatti-heading {
+  display: flex;
+  justify-content: center;
+  transform: skewY(6deg);
+  font-size: 5rem;
+  color: var(--Text);
+  margin-top: 40px;
+  font-family: "Allison", serif;
+}
+.Bugatti-content h2 {
+  transform: skewY(6deg);
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.Bugatti-desc {
+  display: flex;
+  justify-content: center;
+  transform: skewY(6deg);
+  color: black;
+  font-size: 20px;
+  margin-left: 40px;
+  margin-top: 50px;
+  font-family: "Lexend Exa", serif;
+}
+.Bugatti-button {
+  font-size: 1.3rem;
+  font-weight: bolder;
+  padding: 15px;
+  border: none;
+  display: flex;
+  background-color: lightgray;
+  color: rgb(8, 8, 8);
+  margin-left: 11rem;
+  margin-top: 40px;
+  transform: skewY(6deg);
+  transition: transform 0.5s;
+}
+.Bugatti-button:hover {
+  transform: scale(1.1);
+}
+
+.Bugatti-button:active {
+  transform: scale(0.9);
+}
+
+/* Footer */
+
+footer {
+  background: var(--Text);
+}
+.footer-container {
+  width: 85vw;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  justify-content: space-evenly;
+}
+.footer-container ul {
+  list-style: none;
+}
+.footer-content h2 {
+  color: var(--Secondary);
+  font-size: 4rem;
+  font-family: "Allison", serif;
+  margin-bottom: 30px;
+}
+.ql-list a,
+li {
+  text-decoration: none;
+  color: var(--Secondary);
+  font-size: 1rem;
+  margin-bottom: 15px;
+  position: relative;
+}
+.ql-list li a::after {
+  content: "";
+  background: var(--Accent);
+  position: absolute;
+  height: 0.2rem;
+  width: 100%;
+  left: 0;
+  bottom: -4px;
+  transform: scaleX(0);
+  transition: transform 0.2s ease;
+}
+.ql-list li a:hover::after {
+  transform: scaleX(1);
+}
+
+.footer-content p {
+  color: var(--Secondary);
+  font-size: 1;
+  margin-bottom: 15px;
+}
+.footer-content {
+  text-align: center;
+}
+.footer-content i {
+  font-size: 2.5rem;
+  color: var(--Secondary);
+}
+.Copy-right {
+  color: var(--Secondary);
+  text-align: center;
+  font-size: 1.1rem;
+  margin-top: 40px;
+}
+i {
+  margin-left: 10px;
+}
+i:hover {
+  color: var(--Accent);
+}

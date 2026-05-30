@@ -1,0 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  font-family: "Poppins", serif;
+}
+.body {
+  padding: 0px 100px;
+
+  font-weight: 500;
+  font-style: normal;
+}
+.Header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.Header p {
+  display: flex;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+.nav {
+  display: flex;
+  gap: 30px;
+  list-style-type: none;
+}
+.nav_links {
+  text-decoration: none;
+}
+.Intro {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(237, 237, 237);
+  padding: 150px 100px;
+  flex-wrap: wrap-reverse;
+}
+.Intro img {
+  border-radius: 50%;
+  margin-right: 300px;
+}
+.Intro h1 {
+  font-weight: bolder;
+  font-size: 2.7rem;
+  margin-bottom: 10px;
+}
+.Intro p {
+  font-size: 1.6rem;
+}
+.education {
+  text-align: center;
+  flex-wrap: wrap-reverse;
+}
+.education h1 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+.edu_container {
+  display: flex;
+  justify-content: space-evenly;
+}
+.edu_txt {
+  text-align: left;
+}
+.edu_txt h3 {
+  font-size: 1.3rem;
+}
+.edu_txt p {
+  font-size: 1rem;
+  margin: 5px auto;
+}
+.Contact {
+  text-align: center;
+  margin: 50px;
+  background-color: rgb(237, 237, 237);
+  padding: 80px 80px;
+  display: block;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.Contact h3 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.Contact form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.footer {
+  background-color: black;
+  padding: 30px 30px;
+  color: white;
+}
+.Contact input,
+textarea {
+  width: 600px;
+}
+
+.Contact button {
+  width: 610px;
+}

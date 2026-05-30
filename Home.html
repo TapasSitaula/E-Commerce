@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChronoCove</title>
+    <link rel="stylesheet" href="/Home/style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <style>
+      footer {
+        background: var(--Text);
+        padding-top: 50px;
+      }
+      .footer-container {
+        width: 85vw;
+        margin: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        justify-content: space-evenly;
+      }
+      .footer-container ul {
+        list-style: none;
+      }
+      .footer-content h2 {
+        color: var(--Secondary);
+        font-size: 4rem;
+        font-family: "Allison", serif;
+        margin-bottom: 30px;
+      }
+      .ql-list a,
+      li {
+        text-decoration: none;
+        color: var(--Secondary);
+        font-size: 1rem;
+        margin-bottom: 15px;
+        position: relative;
+      }
+      .ql-list li a::after {
+        content: "";
+        background: var(--Accent);
+        position: absolute;
+        height: 0.2rem;
+        width: 100%;
+        left: 0;
+        bottom: -4px;
+        transform: scaleX(0);
+        transition: transform 0.2s ease;
+      }
+      .ql-list li a:hover::after {
+        transform: scaleX(1);
+      }
+
+      .footer-content p {
+        color: var(--Secondary);
+        font-size: 1;
+        margin-bottom: 15px;
+      }
+      .footer-content {
+        text-align: center;
+      }
+      .footer-content i {
+        font-size: 2.5rem;
+        color: var(--Secondary);
+      }
+      .Copy-right {
+        color: var(--Secondary);
+        text-align: center;
+        font-size: 1.1rem;
+        margin-top: 40px;
+      }
+      i {
+        margin-left: 10px;
+      }
+      i:hover {
+        color: var(--Accent);
+      }
+    </style>
+  </head>
+
+  <body>
+    <section class="section-1 section">
+      <nav>
+        <div>ChronoCove</div>
+        <ul>
+          <li><a href="/Home.html">HOME</a></li>
+          <li><a href="/product.html">PRODUCT</a></li>
+          <li><a href="/blog.html">BLOG</a></li>
+          <li><a href="/research.html">RESEARCH</a></li>
+          <li><a href="/AboutUs.html">ABOUT US</a></li>
+        </ul>
+      </nav>
+
+      <header>
+        <div class="vid-container">
+          <video autoplay muted loop>
+            <source src="/assets/Header Video.mp4" />
+          </video>
+          <div class="vid-content">
+            <h1>Winter Collection</h1>
+            <a href="#New-Arrivals">Explore More</a>
+          </div>
+        </div>
+      </header>
+    </section>
+
+    <section class="section-2 section">
+      <div class="section-2-container">
+       
+      <div class="feature">
+        <h1>Featured Products</h1>
+      </div>
+      <div class="wrapper">
+        <i id="left" class="fa-solid fa-angle-left"></i>
+        <ul class="slider">
+          <li class="box">
+            <div class="img"><img src="/assets/SNR031J1.png" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/navitimer.webp" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/seamaster.avif" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/vacheron.avif" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/de ville.avif" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/1902.avif" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/king sekko.png" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/omega speedmaster.avif" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/royal oak 2.png" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/Submariner.avif" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/omega 600m.avif" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/omega constellation.avif" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/jacov and co.webp" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/omega tourbilion.avif" alt="1"></div>
+          </li>
+          <li class="box">
+            <div class="img"><img src="/assets/Rolex Yacht master.avif" alt="1"></div>
+          </li>
+        </ul>
+        <i id="right" class="fa-solid fa-angle-right"></i>
+      </div>
+      <div class="feature-product-button">
+        <a href="/product.html"><button>Shop Now</button></a>
+      </div>
+
+    </section>
+
+    <section class="section-3 section" id="New-Arrivals">
+      <div class="new-arrival-product-1">
+        <div class="img-cont-1">
+          <img src="/assets/Tourbillon.avif" alt="watch image 1" />
+        </div>
+        <div class="content-1">
+          <h1>Tourbillon</h1>
+          <h2>Blue Titanium</h2>
+          <p>$340,000</p>
+          <div>
+            <a href="/Product/Bugatti.html">
+              <button class="button-cont-1">Get Your's Now</button>
+            </a>
+          </div>
+        </div>
+
+        <div class="img-cont-2">
+          <img src="/assets/dragon 2.avif" alt="watch image 2" />
+        </div>
+        <div class="content-2">
+          <h1>Astronomia</h1>
+          <h2>Rose Gold Dragon</h2>
+          <p>$450,000</p>
+          <div>
+            <a href="/Product/Astronomia.html">
+              <button class="button-cont-2">Get Your's Now</button>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="new-arrival-text">
+        <h1>New Arrivals</h1>
+      </div>
+
+      <div class="new-arrival-product-2">
+        <div class="img-cont-3">
+          <img src="/assets/daydate 2.png" alt="watch image 1" />
+        </div>
+        <div class="content-3">
+          <h1>Day-Date 40</h1>
+          <h2>Oyster,platinum</h2>
+          <p>$68,000</p>
+          <div>
+            <a href="/Product/RolexDay.html">
+              <button class="button-cont-3">Get Your's Now</button>
+            </a>
+          </div>
+        </div>
+
+        <div class="img-cont-4">
+          <img src="/assets/gmt master 2.webp" alt="watch image 2" />
+        </div>
+        <div class="content-2">
+          <h1>Gmt-Master ii</h1>
+          <h2>Oyster,Oystersteel</h2>
+          <p>$12,000</p>
+          <div>
+            <a href="/Product/RolexGmt.html">
+              <button class="button-cont-4">Get Your's Now</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-4 section">
+      <div class="section-4-container">
+        <div class="content">
+          <h1 class="content-sale">30% oFF</h1>
+          <h1 class="content-text">Night Market</h1>
+          <a href="/Product/nightMarket.html">
+            <button class="content-button">Get Yours Now</button>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- section 5 css  -->
+    <section class="section-5 section">
+      <h1 class="sec-5-header">Our Collection</h1>
+      <div class="grid-cont-collection">
+        <div class="grid-box" Collection-item="Omega"></div>
+        <div class="grid-box" Collection-item="Rolex"></div>
+        <div class="grid-box" Collection-item="Sekko"></div>
+        <div class="grid-box" Collection-item="Jacob & Co"></div>
+        <div class="grid-box" Collection-item="Audemars Piguet"></div>
+      </div>
+    </section>
+
+    <section class="section-6">
+      <div class="news-cont">
+        <form action="">
+          <h1>Join Our Newsletter</h1>
+          <div class="email-box">
+            <i class="fas fa-envelope"></i>
+            <input type="email" placeholder="Enter Your Email" />
+            <button>Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-content">
+          <h2>Quick links</h2>
+          <ul class="ql-list">
+            <li><a href="/Home.html">HOME</a></li>
+            <li><a href="/product.html">PRODUCT</a></li>
+            <li><a href="/blog.html">BLOG</a></li>
+            <li><a href="/research.html">RESEARCH</a></li>
+            <li><a href="/AboutUs.html">ABOUT US</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-content">
+          <h2>Contact Us</h2>
+          <p>Email: Chronocove@gmail.com</p>
+          <p>Phone: +977 9734545655</p>
+          <p>Location: NewRoad, Kathmandu</p>
+        </div>
+
+        <div class="footer-content">
+          <h2>Follow us</h2>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/login.php/"target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/?logout=1738420381454&mx=2" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="Copy-right">
+        <p>&copy 2025 ChronoCove . All rights reserved</p>
+      </div>
+    </footer>
+  </body>
+  <script src="/Home/main.js"></script>
+</html>

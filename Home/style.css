@@ -1,0 +1,472 @@
+/* Importing font used for whole page */
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Exa&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Allison&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lexend Exa", serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+:root {
+  --Text: #1a1a40;
+  --Primary: #0b3d91;
+  --Secondary: #f9f6f1;
+  --Accent: #b76e79;
+  --grey: #3e3f43;
+  --light-black: #1d1d1d;
+  --light-grey: #d3d3d3;
+}
+
+.section {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Section 1 CSS */
+nav {
+  width: 100%;
+  height: 15vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  background-color: var(--Text);
+}
+nav div {
+  font-size: 5rem;
+  color: var(--Secondary);
+  font-family: "Lavishly Yours", serif;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+nav ul a {
+  text-decoration: none;
+  margin: 1.5rem;
+  color: var(--Secondary);
+  font-size: 1.2rem;
+  position: relative;
+}
+nav li a::after {
+  content: "";
+  background: var(--Accent);
+  position: absolute;
+  height: 0.2rem;
+  width: 100%;
+  left: 0;
+  bottom: -4px;
+  transform: scaleX(0);
+  transition: transform 0.2s ease;
+}
+nav li a:hover::after {
+  transform: scaleX(1);
+}
+
+header {
+  width: 100vw;
+  height: 85vh;
+}
+.vid-container {
+  height: 85vh;
+  position: relative;
+}
+
+.vid-container video {
+  height: 85vh;
+  width: 100vw;
+  object-fit: cover;
+  position: absolute;
+  z-index: -2;
+}
+.vid-container::before {
+  content: "";
+  background: rgba(0, 0, 0, 0.2);
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.vid-content {
+  text-align: center;
+  padding-top: 400px;
+}
+.vid-content h1 {
+  font-size: 14rem;
+  color: var(--Secondary);
+  font-weight: 600;
+  transition: 0.2s;
+  z-index: 1;
+  font-family: "Allison", serif;
+  text-shadow: 0 3px 5px rgb(1, 47, 255);
+}
+.vid-content h1:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+.vid-content a {
+  text-decoration: none;
+  display: inline-block;
+  color: var(--Secondary);
+  font-size: 3rem;
+  border: 2px solid var(--Secondary);
+  padding: 12px 20px;
+  border-radius: 50px;
+  z-index: 1;
+  font-family: "Allison", serif;
+  transition: transform 0.2s ease-in-out;
+}
+.vid-content a:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+/* Section 2 css */
+
+.section-2-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.feature h1 {
+  color: var(--Text);
+  text-align: center;
+  font-size: 10rem;
+
+  font-family: "Allison", serif;
+}
+.wrapper {
+  max-width: 90rem;
+  width: 100%;
+  position: relative;
+}
+
+.wrapper .slider {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% / 3) - 12px);
+  gap: 1rem;
+  overflow: hidden;
+}
+
+.wrapper i {
+  height: 5rem;
+  width: 5rem;
+  background: var(--Text);
+  color: var(--Secondary);
+  text-align: center;
+  line-height: 5rem;
+  border-radius: 50%;
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.23);
+  font-size: 2rem;
+}
+.wrapper i:hover {
+  color: var(--Accent);
+}
+
+.wrapper i:first-child {
+  left: -100px;
+}
+.wrapper i:last-child {
+  right: -80px;
+}
+
+.slider .box {
+  background: var(--Text);
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 550px;
+}
+
+.box .img img {
+  width: 500px;
+  height: 500px;
+  object-fit: cover;
+}
+
+.feature-product-button button {
+  font-size: 4rem;
+  padding: 0.1rem 1rem;
+  color: var(--Secondary);
+  background-color: var(--Text);
+  border: none;
+  border-radius: 0.5rem;
+  margin-top: 20px;
+  font-family: "Allison", serif;
+  transition: transform 0.2s ease-in-out;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.23);
+}
+button:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+/* section-3 css */
+
+.new-arrival-product-1 {
+  width: 100vw;
+  height: 40vh;
+  /* background-color: var(--Secondary); */
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.img-cont-1 img {
+  width: 20rem;
+}
+.content-1 h1 {
+  font-size: 6rem;
+  font-family: "Allison", serif;
+}
+.content-1 h2 {
+  font-size: 2rem;
+}
+.content-1 p {
+  font-size: 1.5rem;
+  margin: 10px 0;
+}
+
+.img-cont-2 img {
+  width: 20rem;
+}
+.content-2 h1 {
+  font-size: 6rem;
+  font-family: "Allison", serif;
+}
+.content-2 h2 {
+  font-size: 2rem;
+}
+.content-2 p {
+  font-size: 1.5rem;
+  margin: 10px 0;
+}
+.new-arrival-text {
+  width: 100vw;
+  height: 20vh;
+  background-color: var(--Text);
+  color: var(--Secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.new-arrival-text h1 {
+  font-size: 8rem;
+  font-family: "Allison", serif;
+}
+.new-arrival-product-2 {
+  width: 100vw;
+  height: 40vh;
+  /* background-color: var(--Secondary); */
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.img-cont-3 img {
+  width: 24rem;
+}
+.content-3 h1 {
+  font-size: 6rem;
+  font-family: "Allison", serif;
+}
+.content-3 h2 {
+  font-size: 2rem;
+}
+.content-3 p {
+  font-size: 1.5rem;
+  margin: 10px 0;
+}
+.img-cont-4 img {
+  width: 24rem;
+}
+.content-3 h1 {
+  font-size: 6rem;
+  font-family: "Allison", serif;
+}
+.content-3 h2 {
+  font-size: 2rem;
+}
+.content-3 p {
+  font-size: 1.5rem;
+  margin: 10px 0;
+}
+.button-cont-1,
+.button-cont-2,
+.button-cont-3,
+.button-cont-4 {
+  font-size: 2.5rem;
+  padding: 0.5rem 0.5rem;
+  background-color: var(--Text);
+  color: var(--Secondary);
+  border: none;
+  border-radius: 0.5rem;
+  font-family: "Allison", serif;
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Section 4 CSS */
+.section-4 {
+  display: flex;
+  align-items: center;
+}
+
+.section-4-container {
+  width: 100%;
+  height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-image: url("/assets/banner\ img.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  background-attachment: fixed;
+}
+
+.content-sale {
+  font-size: 5rem;
+  color: var(--Secondary);
+  font-family: "Allison", serif;
+}
+.content-text {
+  font-size: 5rem;
+  color: var(--Secondary);
+
+  margin-bottom: 1.5rem;
+}
+.content-button {
+  font-size: 3rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--Secondary);
+  color: var(--Text);
+  border: none;
+  border-radius: 0.5rem;
+  font-family: "Allison", serif;
+  transition: transform 0.2s ease-in-out;
+}
+.section-4-container::before {
+  content: "";
+  background: rgba(0, 0, 0, 0.45);
+  position: absolute;
+  inset: 0;
+}
+.content {
+  z-index: 1;
+}
+
+/* section 5 css  */
+
+.sec-5-header {
+  text-align: center;
+  padding-top: 30px;
+  font-family: "Allison", serif;
+  font-size: 9rem;
+}
+.grid-cont-collection {
+  width: 60%;
+  height: 80vh;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 1.1rem;
+  /* grid-auto-columns: 15rem; */
+}
+.grid-box {
+  background: var(--light-grey);
+  position: relative;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.grid-box:nth-child(1) {
+  grid-column: 1/3;
+  background-image: url(/assets/omega\ banner.jpg);
+}
+
+.grid-box::after {
+  content: attr(Collection-item);
+  position: absolute;
+  background-color: var(--Secondary);
+  color: var(--Text);
+  top: 45%;
+  transform: translate(50% -50%);
+  padding: 1rem 1.3rem;
+  font-size: 1.3rem;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease-in-out;
+}
+.grid-box:hover::after {
+  opacity: 1;
+  visibility: visible;
+}
+.grid-box:nth-child(2) {
+  background-image: url(/assets/Rolex\ banner.webp);
+}
+.grid-box:nth-child(3) {
+  background-image: url(/assets/sekko\ banner.webp);
+}
+.grid-box:nth-child(4) {
+  background-image: url(/assets/j&co\ banner.jpeg);
+}
+.grid-box:nth-child(5) {
+  background-image: url(/assets/ap\ banner.jpg);
+}
+
+/* section 6 css */
+
+.news-cont {
+  padding: 50px 50px;
+  text-align: center;
+  color: var(--Text);
+}
+.email-box {
+  height: 40px;
+  display: flex;
+  justify-content: center;
+}
+.email-box i {
+  background-color: var(--Text);
+  width: 40px;
+  line-height: 40px;
+  color: var(--Secondary);
+}
+.email-box input,
+button {
+  border: none;
+  outline: none;
+}
+.email-box input {
+  width: 400px;
+  padding: 0 10px;
+  background-color: var(--Secondary);
+}
+.email-box button {
+  background: var(--Text);
+  color: var(--Secondary);
+  padding: 1 10px;
+  transition: transform 0.2s ease-in-out;
+  cursor: pointer;
+  width: 100px;
+}
+.news-cont h1 {
+  padding-bottom: 20px;
+  font-size: 2rem;
+}

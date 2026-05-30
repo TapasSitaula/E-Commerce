@@ -1,0 +1,242 @@
+/* Importing font used for whole page */
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Exa&display=swap");
+/*  Importing font for logo */
+@import url("https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Allison&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lexend Exa", serif;
+  font-family: "Roboto", serif;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --Text: #1a1a40;
+  --Primary: #0b3d91;
+  --Secondary: #f9f6f1;
+  --Accent: #b76e79;
+  --grey: #3e3f43;
+  --light-black: #1d1d1d;
+  --light-grey: #d3d3d3;
+
+  --big-font: 6.6rem;
+}
+/* FOR NAVIGATION */
+
+nav {
+  width: 100%;
+  height: 17vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+nav div {
+  font-size: 4rem;
+  color: var(--Secondary);
+  font-family: "Lavishly Yours", serif;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+nav ul a {
+  text-decoration: none;
+  margin: 1.5rem;
+  color: var(--Secondary);
+  font-size: 1.2rem;
+  position: relative;
+  font-family: "Lexend Exa", serif;
+}
+nav li a::after {
+  content: "";
+  background: var(--Accent);
+  position: absolute;
+  height: 0.2rem;
+  width: 100%;
+  left: 0;
+  bottom: -4px;
+  transform: scaleX(0);
+  transition: transform 0.2s ease;
+}
+nav li a:hover::after {
+  transform: scaleX(1.1);
+}
+
+.section {
+  min-height: 100vh;
+  width: 100%;
+  background: var(--Text);
+}
+.section-1 {
+  background-color: var(--Text);
+}
+
+/* Hero Section */
+
+.MainSection {
+  background: var(--Secondary);
+}
+
+.Main-section-conainer {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.content h5 {
+  color: var(--Secondary);
+}
+.heading {
+  font-size: var(--big-font);
+  color: var(--Text);
+  font-family: "Lexend Exa", serif;
+}
+.heading1 {
+  font-size: var(--big-font);
+  margin-left: 10rem;
+  color: var(--Text);
+  font-family: "Lexend Exa", serif;
+}
+
+.heading2 {
+  font-size: 5rem;
+  color: var(--Text);
+  margin-left: 7rem;
+  font-family: "Lexend Exa", serif;
+}
+.offer-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 4rem;
+  margin-left: 20rem;
+  width: 24rem;
+  height: 6vh;
+  font-size: 30px;
+  font-family: "Lexend Exa", serif;
+  font-weight: bolder;
+  border: none;
+  background-color: var(--Secondary);
+  transition: transform 0.5s;
+}
+.offer-button:hover {
+  cursor: pointer;
+  transform: scaleX(1.1);
+}
+
+/* watch */
+.offer-heading {
+  font-size: 4rem;
+  text-align: center;
+  font-family: "Lexend Exa", serif;
+  color: var(--Secondary);
+
+  margin-top: 2rem;
+  height: 13vh;
+  /* font-weight: bolder; */
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 4rem;
+  margin-top: 4rem;
+}
+.card1 {
+  background-color: var(--Secondary);
+  width: 50rem;
+  height: 73vh;
+}
+
+.card-image {
+  width: 350px;
+  transition: transform 0.5s;
+}
+.card-image:hover {
+  transform: scale(1.2);
+}
+
+.card-image1 {
+  width: 330px;
+  transition: transform 0.5s;
+}
+.card-image1:hover {
+  transform: scale(1.2);
+}
+
+.watch-name {
+  margin-top: 50px;
+}
+.watch-name1 {
+  margin-top: 55px;
+}
+.watch-name2 {
+  margin-top: 55px;
+}
+/* For discount price */
+
+.dis-price {
+  margin-top: 15px;
+  font-family: "Lexend Exa", serif;
+  font-size: 1.2rem;
+  text-decoration: line-through;
+}
+.dis-price1 {
+  margin-top: 40px;
+  font-family: "Lexend Exa", serif;
+  font-size: 1.2rem;
+  text-decoration: line-through;
+}
+.dis-price2 {
+  margin-top: 45px;
+  font-family: "Lexend Exa", serif;
+  font-size: 1.2rem;
+  text-decoration: line-through;
+}
+.dis-price3 {
+  margin-top: 22px;
+  font-family: "Lexend Exa", serif;
+  font-size: 1.2rem;
+  text-decoration: line-through;
+}
+
+/* price after discount */
+
+.buy {
+  font-size: 1.1rem;
+  border: none;
+  padding: 0.4rem 1rem;
+  background-color: black;
+  color: white;
+  transform: scale(1.1);
+  cursor: pointer;
+  transition: transform 0.5s;
+  margin-top: 1rem;
+}
+
+.buy:hover {
+  transform: scale(1);
+}
+
+.price {
+  margin-top: 15px;
+  font-family: "Lexend Exa", serif;
+  font-size: 1.2rem;
+}
+.price1 {
+  margin-top: 12px;
+  font-family: "Lexend Exa", serif;
+  font-size: 1.2rem;
+}
+a {
+  text-decoration: none;
+}
